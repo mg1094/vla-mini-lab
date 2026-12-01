@@ -181,4 +181,4 @@ tests/                 9 个单测
 
 ## License
 
-[MIT](LICENSE) © 2026 苗光
+[MIT](LICENSE) © 2026 MG
