@@ -176,3 +176,9 @@ tests/                 9 个单测
 - RDT-1B：双系统架构（VLM 做规划 + 动作专家做执行）；
 - OpenVLA：基于 Llama 的开源 VLA，动作离散化成 token；
 - 行为克隆（BC）：最基础的模仿学习，本项目策略的核心思想。
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 苗光
